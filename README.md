@@ -8,7 +8,7 @@ Study notes, architectural takeaways, and session summaries from the 4-week, 9-m
 
 | # | Module Topic | GitHub Notes | LinkedIn Article |
 | :--- | :--- | :--- | :--- |
-| **01** | LLM Internals: A Mental Model for AI Engineers | [Notes](./modules/01-llm-internals/) | From text to token to answer *(URL coming soon)* |
+| **01** | LLM Internals: A Mental Model for AI Engineers | [Notes](./modules/01-llm-internals/) | [From text to token to answer](https://www.linkedin.com/pulse/from-text-token-answer-my-notes-first-nvidia-x-ytu-startup-ya%C5%9Far-fhcff/) |
 | **02** | Inference from Code | [Notes](./modules/02-inference-from-code/) | From Request to Response *(URL coming soon)* |
 | **03** | Prompt Engineering as a Systems Problem | [Notes](./modules/03-prompt-engineering-systems/) | Prompt Engineering as a Systems Problem *(URL coming soon)* |
 | **04** | Retrieval-Augmented Generation (RAG) | [Notes](./modules/04-retrieval-augmented-generation/) | Production RAG Starts With Good Evidence *(URL coming soon)* |
