@@ -8,7 +8,7 @@ Study notes, architectural takeaways, and session summaries from the 4-week, 9-m
 
 | # | Module Topic | GitHub Notes | LinkedIn Article |
 | :--- | :--- | :--- | :--- |
-| **01** | LLM Internals: A Mental Model for AI Engineers | [Notes](./modules/01-llm-internals/) | [From text to token to answer](https://www.linkedin.com/pulse/from-text-token-answer-my-notes-first-nvidia-x-ytu-startup-ya%C5%9Far-fhcff/) |
+| **01** | LLM Internals: A Mental Model for AI Engineers | [Notes](./modules/01-llm-internals/) | [From Text to Token to Answer](https://www.linkedin.com/pulse/from-text-token-answer-my-notes-first-nvidia-x-ytu-startup-ya%C5%9Far-fhcff/) |
 | **02** | Inference from Code | [Notes](./modules/02-inference-from-code/) | From Request to Response *(URL coming soon)* |
 | **03** | Prompt Engineering as a Systems Problem | [Notes](./modules/03-prompt-engineering-systems/) | Prompt Engineering as a Systems Problem *(URL coming soon)* |
 | **04** | Retrieval-Augmented Generation (RAG) | [Notes](./modules/04-retrieval-augmented-generation/) | Production RAG Starts With Good Evidence *(URL coming soon)* |
@@ -16,7 +16,7 @@ Study notes, architectural takeaways, and session summaries from the 4-week, 9-m
 | **06** | Agent Loops from First Principles | [Notes](./modules/06-agent-loops/) | Agent Loops from First Principles *(URL coming soon)* |
 | **07** | Engineering for Non-Deterministic Systems | [Notes](./modules/07-non-deterministic-systems/) | Evals, Judges, and Testing Strategies *(URL coming soon)* |
 | **08** | Securing Agentic Applications | [Notes](./modules/08-securing-agentic-applications/) | Securing Agentic Applications *(URL coming soon)* |
-| **09** | From Prototype to Production | [Notes](./modules/09-prototype-to-production/) | From Prototype to Production *(URL coming soon)* |
+| **09** | From Prototype to Production | [Notes](./modules/09-prototype-to-production/) | [From Prototype to Production](https://www.linkedin.com/pulse/from-prototype-production-nejla-nur-ya%C5%9Far-hhavf/) |
 
 ## License
 
